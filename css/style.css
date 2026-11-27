@@ -1,1 +1,27 @@
 /* Här skrivs all din CSS */
+#container {
+    display:grid;
+    height:100vh;
+    grid-template-areas: 
+    'hd hd hd hd'
+    'as mn mn mn'
+    'ft ft ft ft'
+}
+
+header {
+    grid-area: hd;
+    background-color: rgba(244, 80, 151, 1);
+
+}
+aside {
+    grid-area: as;
+    background-color: black;
+}
+main {
+    grid-area: mn;
+    background-color: aquamarine;
+}
+footer {
+    grid-area: ft;
+    background-color: blueviolet;
+}
